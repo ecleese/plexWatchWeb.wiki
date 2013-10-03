@@ -1,4 +1,6 @@
-### XAMPP Timezone Notes
+## XAMPP Users 
+
+### Timezone Notes
 
 During the installation process of XAMPP you will be presented with various dialogue boxes. One such dialogue states that the timezone values in both php.ini and my.ini have been set to “America/Chicago” and that you should change them if they are not correct. The problem is you’re not told where you can easily find those files.
 
