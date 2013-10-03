@@ -1,6 +1,10 @@
-### XAMPP Notes
+### XAMPP Timezone Notes
 
-First, navigate to C:\xampp\php\php.ini and open the file in a plain text editor such as Notepad. Look for the following …
+During the installation process of XAMPP you will be presented with various dialogue boxes. One such dialogue states that the timezone values in both php.ini and my.ini have been set to “America/Chicago” and that you should change them if they are not correct. The problem is you’re not told where you can easily find those files.
+
+Before you do anything you’ll need the timezone information applicable to you. Head over to http://us2.php.net/manual/en/timezones.php where you will find a list of supported timezones divided by various geographic regions. I chose “America”. Then, you will be presented with a list of timezones under the heading “America”. I chose “America/Winnipeg” – select the one applicable to you and make note of it's name.
+
+Navigate to C:\xampp\php\php.ini and open the file in a plain text editor such as Notepad. Look for the following …
 
 ```
 [Date]
