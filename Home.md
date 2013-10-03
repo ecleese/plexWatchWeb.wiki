@@ -63,4 +63,4 @@ AuthUserFile C:/xampp/secret/hidden/place/.htpasswd
 require valid-user
 ```
 
-note: To create an .htaccess file in windows, save the file as ".htaccess."
+To create an .htaccess file in windows, save the file as "**.htaccess.**"
