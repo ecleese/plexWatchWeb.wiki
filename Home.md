@@ -25,25 +25,42 @@ default-time-zone       = "America/Chicago"
 
 Again change the value to the one applicable to you. Save the file and restart MySQL (if it is running) in order for the change to take effect.
 
-### Password Protection
+### Password Protect for plexWatch folder
 
-Password protect /webalizer, /security, and any other XAMPP folders that you decided to keep
-If you want to keep the webalizer and security pages of XAMPP, I suggest that you password protect them. You may also want to password protect other XAMPP pages that you have chosen to keep. You can use the same username/password that you chose for the XAMPP pages, which is stored in the c:\xampp\security\xampp.users file.
+1. Open C:/xampp/apache/conf/httpd.conf
+2. Look for 'mod_rewrite'
+ If status is as a comment with #, make it a command line removing the # in the beginning.
+3. XAMPP for windows does not allow .htaccess files to override httpd.conf file by default so look for:
 
-To protect these folders with the same password that you have for the /xampp folder, you need to add some text just before the </Directory> directives in your Apache config files for each folder, as shown in red below:
+`AllowOverride none` 
+and replace as
+`AllowOverride All`
 
-    Alias /web_folder_name “C:/xampp/foldername”
-    <Directory “C:/xampp/foldername“>
-        …
-        …
-        AuthType Basic
-        AuthUserFile C:\xampp\security\xampp.users
-        require valid-user
-    </Directory>
-The file to edit to add this text for /security and /webalizer is c:\xampp\apache\conf\extra\httpd-xampp.conf. If you kept some of the other XAMPP folders and want to password protect them, I indicate which config files are used on this page.
+To create a new user/pass:
 
-In order for these changes in the config files to take effect, you need to stop Apache and restart it.
+Find xampp/apache/bin/ directory. On my machine that is at C:\xampp\apache\bin\htpasswd.exe.
 
-There are some folders that already have some password protection, and you should leave them alone (if you didn’t already delete them), unless you want them to have the same password as your /xampp folder. If you are running a webdav server, it may be a good idea to keep the separate password file for the webdav server.
+This program will create a user and a password in a specified file (normally .htpasswd). You should open a command prompt and call the following command to create the password file for the first time. (to add new users, simply omit the -c )
 
-There are also some default passwords that XAMPP has created for the /webdav, /restricted, and a /fonts directory (that is protected by /forbidden). Additionally, XAMPP has some default passwords for the FTP and mail servers. I’ll discuss how to change those passwords in a future article.
+`htpasswd.exe -c -b .htpasswd username password`
+
+This will create a new password file called .htpasswd with the username frank and the password password. (the -b command basically tells it to take the password from the command line, if you omit the -b and the password, then the program will ask you to type the password in twice to confirm). Shown below:
+
+```
+C:\xampp\apache\bin>C:\xampp\apache\bin\htpasswd.exe -c C:\xampp\examplepasswords\.htpasswd username
+Automatically using MD5 format.
+New password: *******
+Re-type new password: *******
+Adding password for user username
+```
+
+Simply put the following information into a file called .htaccess, and put the file into the directory to protect. 
+
+```
+AuthName "Protected Area"
+AuthType Basic
+AuthUserFile C:/xampp/secret/hidden/place/.htpasswd
+require valid-user
+```
+
+note: To create an .htaccess file in windows, save the file as ".htaccess."
