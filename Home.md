@@ -28,6 +28,14 @@ default-time-zone       = "America/Chicago"
 
 Again change the value to the one applicable to you. Save the file and restart MySQL (if it is running) in order for the change to take effect.
 
+###PHP CURL HTTPS causing exception SSL certificate problem, verify that the CA cert is OK
+
+This is a pretty common problem in Windows. You need just to set cacert.pem to curl.cainfo.
+
+1. download http://curl.haxx.se/ca/cacert.pem and save it somewhere.
+2. update php.ini -- add curl.cainfo = "PATH_TO/cacert.pem"
+
+
 ### Password Protect for plexWatch folder
 
 1. Open C:/xampp/apache/conf/httpd.conf
