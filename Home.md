@@ -29,7 +29,7 @@ default-time-zone       = "America/Chicago"
 Again change the value to the one applicable to you. Save the file and restart MySQL (if it is running) in order for the change to take effect.
 
 
-###PHP CURL HTTPS causing exception SSL certificate problem, verify that the CA cert is OK
+###PHP CURL HTTPS causing exception SSL certificate problem
 
 This is a pretty common problem in Windows. You need just to set cacert.pem to curl.cainfo.
 
