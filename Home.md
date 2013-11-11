@@ -1,4 +1,4 @@
 # Welcome to the plexWatch/Web Wiki
 
-XAMPP Users
-Synology Users
+* [XAMPP Users](/XAMPP-Users)
+* [Synology Users](/Synology-Users)
