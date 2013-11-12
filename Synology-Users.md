@@ -41,7 +41,11 @@ At this point you need to decide how plexWatch/Web will access your plexWatch da
 
 ![Option 1](https://lh6.googleusercontent.com/-enYthH4bmB4/UoFU4v6ik0I/AAAAAAAABh4/J-IgSa38bZk/w872-h565-no/option-1.jpg)
 
-This configuration step allows the web server to access the plexWatch shared folder. At this point you need a way of automating the transfer of your plexWatch database to this folder. Here are a few options...
+This configuration step allows the web server to access the plexWatch shared folder. 
+
+### Automate transferring the plexWatch database
+
+At this point you need a way of automating the transfer of your plexWatch database to this folder. Here are a few options...
 
 * [Synology Cloudstation](http://www.synology.com/support/download.php?lang=enu&b=5%20bays&m=DS1513%2B)
 * Windows Batch Script:
