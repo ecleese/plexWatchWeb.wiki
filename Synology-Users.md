@@ -6,12 +6,14 @@ Start by logging into your DSM and opening the Control Panel. Inside of the cont
 
 ### Web Services:
 
-### Web Applications Tab:
+**Web Applications Tab:**
+
 * **ENABLE** - Web Station
 
 ![Step 2](https://lh6.googleusercontent.com/-z7BE99JUq0c/UoFU4uBGxTI/AAAAAAAABhs/JKgN25I7tlM/w872-h565-no/step-1.jpg)
 
-### PHP Tab:
+**PHP Tab:**
+
 * **ENABLE** - PHP configuration option register_globals.
 * **ENABLE** - PHP cache
 * **ENABLE** - display_errors to display PHP error message (this is useful for debugging any problems)
