@@ -30,7 +30,7 @@ Once the transfer has been completed you can navigate to the following address t
 [http://hostname_or_ip_of_nas/plexWatch](http://hostname_or_ip_of_nas/plexWatch)
 
 
-**plexWatch Database Access**
+### plexWatch Database Access
 
 At this point you need to decide how plexWatch/Web will access your plexWatch database. There are a variety of ways to accomplish this so it's difficult to say what method will work best for your situation. Some users have utilized [Synology's Cloudstation](http://www.synology.com/dsm/home_file_sharing_cloud_station.php?lang=enu) to keep the database synchronized with their NAS while others have created a simple script that copies the database file to a shared directory on the NAS periodically. If you would like to try one of these methods you will need to configure the following options.
 
