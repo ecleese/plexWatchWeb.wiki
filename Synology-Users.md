@@ -45,10 +45,12 @@ This configuration step allows the web server to access the plexWatch shared fol
 
 ### Automate transferring the plexWatch database
 
-At this point you need a way of automating the transfer of your plexWatch database to this folder. Here are a few options...
+At this point you need a way of automating the transfer of your plexWatch database to your newly created shared folder. Here are a couple options that other users have done so far.
 
 * [Synology Cloudstation](http://www.synology.com/support/download.php?lang=enu&b=5%20bays&m=DS1513%2B)
 * Windows Batch Script:
+
+Create a batch script that can be run by Windows task scheduler at certain time intervals.
 
 ``` 
 net use \\hostname_or_ip_of_nas\plexWatch your_password /USER:username
