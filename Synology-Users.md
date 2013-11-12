@@ -1,4 +1,4 @@
-# How-to: Install plexWatch/Web on a Synology NAS
+## How-to: Install plexWatch/Web on a Synology NAS
 
 Start by logging into your DSM and opening the Control Panel. Inside of the control panel is an icon for "Web Services". Click on this.
 
