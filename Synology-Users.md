@@ -53,7 +53,7 @@ At this point you need a way of automating the transfer of your plexWatch databa
 Create a batch script that can be run by Windows task scheduler at certain time intervals.
 
 ``` 
-net use \\hostname_or_ip_of_nas\plexWatch your_password /USER:username
+net use \\hostname_or_ip_of_nas\plexWatch your_password /USER:your_username
 
 set source=C:\plexWatch\plexWatch.db 
 set destination=\\hostname_or_ip_of_nas\plexWatch\ 
