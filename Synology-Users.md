@@ -4,15 +4,15 @@ Start by logging into your DSM and opening the Control Panel. Inside of the cont
 
 ![Step 1](https://lh3.googleusercontent.com/-3ecu1TXsq2s/UoFVslrFrvI/AAAAAAAABjA/ihyzf5LMaBQ/w1013-h554-no/step-1.jpg)
 
-### Web Services
+**Web Services**
 
-**Web Applications Tab:**
+Web Applications Tab:
 
 * **ENABLE** - Web Station
 
 ![Step 2](https://lh6.googleusercontent.com/-z7BE99JUq0c/UoFU4uBGxTI/AAAAAAAABhs/JKgN25I7tlM/w872-h565-no/step-1.jpg)
 
-**PHP Tab:**
+PHP Tab:
 
 * **ENABLE** - PHP configuration option register_globals.
 * **ENABLE** - PHP cache
