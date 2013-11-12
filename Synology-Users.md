@@ -24,8 +24,20 @@ At this point you need to decide how plexWatch/Web will access your plexWatch da
 * Create a new shared folder (Control Panel/Shared Folder) called "plexWatch"
 * Navigate back to Web Services/PHP Tab:
 * **ENABLE** - Customize PHP open_basedir
-* Add the following to the end of the open_basedir config line without the quotes: **:/volume1/plexWatch**
+* Add the following to the end of the open_basedir config line: **:/volume1/plexWatch**
 
 ![Option 1](https://lh6.googleusercontent.com/-enYthH4bmB4/UoFU4v6ik0I/AAAAAAAABh4/J-IgSa38bZk/w872-h565-no/option-1.jpg)
 
-This configuration step allows the web server to access the plexWatch shared folder. At this point you need a way of automating the transfer of your plexWatch database to this folder. Depending on the operating system where your plexWatch instance resides this could be done several ways.
+This configuration step allows the web server to access the plexWatch shared folder. At this point you need a way of automating the transfer of your plexWatch database to this folder. Here are a few options...
+
+* [Synology Cloudstation](http://www.synology.com/support/download.php?lang=enu&b=5%20bays&m=DS1513%2B)
+* Windows Batch Script:
+
+``` 
+net use \\hostname_or_ip_of_nas\plexWatch your_password /USER:username
+
+set source=C:\plexWatch\plexWatch.db 
+set destination=\\hostname_or_ip_of_nas\plexWatch\ 
+
+copy %source% %destination%
+```
