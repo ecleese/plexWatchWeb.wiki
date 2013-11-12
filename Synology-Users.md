@@ -19,7 +19,7 @@ Start by logging into your DSM and opening the Control Panel. Inside of the cont
 
 ![Step 3](https://lh3.googleusercontent.com/-zr-VYh3Kg6M/UoFU5EfJNAI/AAAAAAAABiE/2HcPHiWBaGE/w872-h565-no/step-3.jpg)
 
-At this point you need to decide how plexWatch/Web will access your plexWatch database. There are a variety of ways to do this and every network is different. Here is one example.
+At this point you need to decide how plexWatch/Web will access your plexWatch database. There are a variety of ways to accomplish this so it's difficult to say what method will work best for your situation. Some users have utilized [Synology's Cloudstation](http://www.synology.com/dsm/home_file_sharing_cloud_station.php?lang=enu) to keep the database synchronized with their NAS while others have created a simple script that copies the database file to a shared directory on the NAS periodically. If you would like to try one of these methods you will need to configure the following options.
 
 * Create a new shared folder (Control Panel/Shared Folder) called "plexWatch"
 * Navigate back to Web Services/PHP Tab:
@@ -27,3 +27,5 @@ At this point you need to decide how plexWatch/Web will access your plexWatch da
 * Add the following to the end of the open_basedir config line without the quotes: **:/volume1/plexWatch**
 
 ![Option 1](https://lh6.googleusercontent.com/-enYthH4bmB4/UoFU4v6ik0I/AAAAAAAABh4/J-IgSa38bZk/w872-h565-no/option-1.jpg)
+
+This configuration step allows the web server to access the plexWatch shared folder. At this point you need a way of automating the transfer of your plexWatch database to this folder. Depending on the operating system where your plexWatch instance resides this could be done several ways.
