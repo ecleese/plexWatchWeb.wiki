@@ -21,7 +21,7 @@ PHP Tab:
 
 ![Step 3](https://lh3.googleusercontent.com/-zr-VYh3Kg6M/UoFU5EfJNAI/AAAAAAAABiE/2HcPHiWBaGE/w872-h565-no/step-3.jpg)
 
-Next, copy all of the contents inside the plexWatch/Web zip file to a folder inside of the "web" shared folder now accessible on your NAS. (\\hostname_or_ip_of_nas\web\plexWatch)
+Next, copy all of the contents inside the plexWatch/Web zip file to a folder inside of the "web" shared folder now accessible on your NAS. This transfer can be accomplished via traditional file sharing protocols (SMB, AFP, NFS, FTP, etc) or via Synology's Filestation (see image below).
 
 ![Step 4](https://lh3.googleusercontent.com/-0WVX8ZBfzVQ/UoFU5J23l3I/AAAAAAAABiM/KX54jZO_5jA/w1189-h695-no/step-4.jpg)
 
