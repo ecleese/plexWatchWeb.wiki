@@ -1,6 +1,6 @@
 ### Welcome to the plexWatch/Web Wiki
 
-**Contents**
+**Troubleshooting**
 * [General Troubleshooting](/ecleese/plexWatchWeb/wiki/Troubleshooting)
 * [XAMPP Users](/ecleese/plexWatchWeb/wiki/XAMPP-Users)
 * [Synology Users](/ecleese/plexWatchWeb/wiki/Synology-Users)
