@@ -26,7 +26,7 @@ Again change the value to the one applicable to you. Save the file and restart M
 
 ###PHP CURL HTTPS causing exception SSL certificate problem
 
-This is a pretty common problem in Windows. You need just to set cacert.pem to curl.cainfo.
+You need just to set cacert.pem to curl.cainfo.
 
 1. download http://curl.haxx.se/ca/cacert.pem and save it somewhere.
 2. update php.ini -- add curl.cainfo = "PATH_TO/cacert.pem"
@@ -38,7 +38,7 @@ This is a pretty common problem in Windows. You need just to set cacert.pem to c
 1. Open C:/xampp/apache/conf/httpd.conf
 2. Look for 'mod_rewrite'
  If status is as a comment with #, make it a command line removing the # in the beginning.
-3. XAMPP for windows does not allow .htaccess files to override httpd.conf file by default so look for:
+3. By default, XAMPP for windows does not allow .htaccess files to override httpd.conf file so look for:
 
 `AllowOverride none` 
 and replace as
