@@ -1,6 +1,7 @@
 ### Welcome to the plexWatch/Web Wiki
 
 **Contents**
+* [Installation Notes](/ecleese/plexWatchWeb/wiki/Installation-Notes)
 * [XAMPP Users](/ecleese/plexWatchWeb/wiki/XAMPP-Users)
 * [Synology Users](/ecleese/plexWatchWeb/wiki/Synology-Users)
 * [FreeBSD Users](/ecleese/plexWatchWeb/wiki/FreeBSD-Users)
