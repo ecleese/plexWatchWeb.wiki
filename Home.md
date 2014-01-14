@@ -4,7 +4,7 @@
 * [Installation](/ecleese/plexWatchWeb/wiki/Installation)
 
 **Troubleshooting**
-* [General Troubleshooting](/ecleese/plexWatchWeb/wiki/Troubleshooting)
+* [General Troubleshooting](/ecleese/plexWatchWeb/wiki/General-Troubleshooting)
 * [XAMPP Users](/ecleese/plexWatchWeb/wiki/XAMPP-Users)
 * [Synology Users](/ecleese/plexWatchWeb/wiki/Synology-Users)
 * [FreeBSD Users](/ecleese/plexWatchWeb/wiki/FreeBSD-Users)
