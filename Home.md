@@ -1,5 +1,8 @@
 ### Welcome to the plexWatch/Web Wiki
 
+**Getting Started**
+* [Installation](/ecleese/plexWatchWeb/wiki/Installation)
+
 **Troubleshooting**
 * [General Troubleshooting](/ecleese/plexWatchWeb/wiki/Troubleshooting)
 * [XAMPP Users](/ecleese/plexWatchWeb/wiki/XAMPP-Users)
