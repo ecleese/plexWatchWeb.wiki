@@ -1,7 +1,7 @@
 ### Welcome to the plexWatch/Web Wiki
 
 **Contents**
-* [Common Post Installation Problems](/ecleese/plexWatchWeb/wiki/Common-post-installation-problems)
+* [General Troubleshooting](/ecleese/plexWatchWeb/wiki/Troubleshooting)
 * [XAMPP Users](/ecleese/plexWatchWeb/wiki/XAMPP-Users)
 * [Synology Users](/ecleese/plexWatchWeb/wiki/Synology-Users)
 * [FreeBSD Users](/ecleese/plexWatchWeb/wiki/FreeBSD-Users)
