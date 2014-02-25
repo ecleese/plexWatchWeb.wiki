@@ -29,7 +29,9 @@ Again change the value to the one applicable to you. Save the file and restart M
 You need just to set cacert.pem to curl.cainfo.
 
 1. download http://curl.haxx.se/ca/cacert.pem and save it somewhere.
-2. update php.ini -- add curl.cainfo = "PATH_TO/cacert.pem"
+2. update your php.ini file by adding the following line:
+
+`curl.cainfo = "C:\path\to\cacert.pem"`
 
 
 
