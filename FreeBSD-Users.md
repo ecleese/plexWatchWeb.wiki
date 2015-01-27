@@ -1,14 +1,9 @@
-The following packages should get the installation working:
+The following packages should get the installation working with PHP5:
 
-    pkg install p5-libwww
-    pkg install p5-XML-Simple
-    pkg install p5-Time-Duration
-    pkg install p5-Time-modules
-    pkg install p5-DBD-SQLite
-    pkg install p5-JSON
-    pkg install p5-LWP-Protocol-https
-
-_p5-LWP-Protocol-https may only be needed for PushOver support._
+    pkg install php5-sqlite3
+    pkg install php5-curl
+    pkg install php5-json
+    pkg install php5-extensions
 
 FreeBSD requirements should also be available within the ports repository: 
 * /usr/ports/databases
