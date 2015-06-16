@@ -12,8 +12,54 @@ and before we actually install PlexWatchWeb, lets install a few package requirem
 
 `sudo apt-get install php5 php5-sqlite php5-curl php5-json libfile-readbackwards-perl`
 
-then to download the dev branch
+### Install
+
+then to download the dev branch of PlexWatchWeb
 
 `sudo git clone --recursive --branch dev https://github.com/ecleese/plexWatchWeb`
 
-You will now have a folder PlexWatchWeb in your home dir.
+You will now have a folder PlexWatchWeb in your home dir. 
+
+if you have a default index.html file in apache we want to remove it for now
+
+`sudo rm /var/www/html/index.html`
+
+now move the downloaded package to the WebServer base dir. (you can shift it anywhere in /var/www/<your_dir> depending on your apache set up. /var/www/HTML is the default place Apache will look for index.php file. Look into vhost config if you have multiple sites or different set ups.
+
+`sudo mv PlexWatchWeb/* /var/www/html`
+
+and delete the PlexWatchWeb download folder
+
+`sudo rm -R PlexWatchWeb`
+
+ Now we need to make the database plexWatch.db writable by the Apache Webserver
+
+`chown -R www-data:www-data /opt/plexWatch/plexWatch.db`
+
+and to also make the plexWatchWeb folder in the webserver writable, specifically the config/config.php file.
+
+`sudo chown -R www-data:www-data /var/www/html`
+
+(i have give /html but use what ever location your plexWatchWeb files are placed in Apache is using.)
+
+At this point open a web browser on your server and type in 'localhost'.  Hopefully you see a nice splash screen like this (insert the splash image later). Its all shiny green if we installed the prerequisites correctly above. If you dont have a GUI for the server open a web browser on a connected computer in your local network and type in the <server IP>:80 or what ever port you have the site set to.
+
+If not already configured in plexWatch you want to set up the cronjob like so (so you get timely statistics through into PlexWatchWeb.
+
+`sudo nano /etc/crontab`
+
+and enter
+
+`* *     * * *   www-data        /opt/plexWatch/plexWatch.pl`
+
+`*/15 *  * * *   www-data       /opt/plexWatch/plexWatch.pl --recently_added=mov`
+
+save and close the crontab
+
+Then Fire up plex and watch something, it should appear in the now watching of PlexWatchWeb,
+and in the coming minutes the database in PlexWeb should start to fill and data appear for viewing
+in PlexWatchWeb.
+
+Enjoy.
+
+
