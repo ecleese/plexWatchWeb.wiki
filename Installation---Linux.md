@@ -44,7 +44,11 @@ and to also make the plexWatchWeb folder in the webserver writable, specifically
 
 (i have give /html but use what ever location your plexWatchWeb files are placed in Apache is using.)
 
-At this point open a web browser on your server and type in 'localhost'.  Hopefully you see a nice splash screen like this (insert the splash image later). Its all shiny green if we installed the prerequisites correctly above. If you dont have a GUI for the server open a web browser on a connected computer in your local network and type in the <server IP>:80 or what ever port you have the site set to.
+At this point open a web browser on your server and type in 'localhost'.  Hopefully you see a nice splash screen like this. 
+
+![PlexWatchWeb splash screen](http://oxzore.com/img/2014-02-14%2012_42_15.png)
+
+Its all shiny green if we installed the prerequisites correctly above. If you dont have a GUI for the server open a web browser on a connected computer in your local network and type in the <server IP>:80 or what ever port you have the site set to.
 
 If not already configured in plexWatch you want to set up the cronjob like so (so you get timely statistics through into PlexWatchWeb.
 
