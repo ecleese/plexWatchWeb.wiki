@@ -10,7 +10,7 @@ Apache install can be found [here](https://help.ubuntu.com/lts/serverguide/httpd
 
 First set to your home directory
 
-`cd ~`  
+`cd ~/`  
 
 and before we actually install PlexWatchWeb, lets install a few package requirements
 
