@@ -1,9 +1,9 @@
 ## Linux Install
-For this install guide, a base Ubuntu 14.04 LTS and Apache 2.4.7 are used as a reference for the base install of PlexWatchWeb.
+For this install guide, a base Ubuntu 14.04 LTS and Apache 2.4.7 are used as a reference for the base install of PlexWatchWeb. Apache install can be found [here](https://help.ubuntu.com/lts/serverguide/httpd.html)
 
 ### Prerequisites
 * A functional version of PlexWatch should be installed, the installation guide for this is [here](https://github.com/ljunkie/plexWatch)
-* You need to have installed git 
+* You need to have installed git  (sudo apt-get install git)
 
 First set to our home directory
 
