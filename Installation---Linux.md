@@ -1,3 +1,4 @@
+## Linux Install
 For this install guide, a base Ubuntu 14.04 LTS and Apache 2.4.7 are used as a reference for the base install of PlexWatchWeb.
 
 ### Prerequisites
