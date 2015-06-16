@@ -2,7 +2,7 @@
 
 **Getting Started**
 * [Installation](/ecleese/plexWatchWeb/wiki/Installation)
-* [Installation Linux](/ecleese/plexWatchWeb/wiki/Installation---Linux)
+* [Installation Linux (Ubuntu)](/ecleese/plexWatchWeb/wiki/Installation-Linux-(Ubuntu))
 
 **Troubleshooting**
 * [General Troubleshooting](/ecleese/plexWatchWeb/wiki/General-Troubleshooting)
