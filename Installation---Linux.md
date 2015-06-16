@@ -15,4 +15,5 @@ and before we actually install PlexWatchWeb, lets install a few package requirem
 then to download the dev branch
 
 `sudo git clone --recursive --branch dev https://github.com/ecleese/plexWatchWeb`
+
 You will now have a folder PlexWatchWeb in your home dir.
