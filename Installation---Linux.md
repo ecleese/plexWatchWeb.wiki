@@ -10,7 +10,8 @@ First set to our home directory
 
 and before we actually install PlexWatchWeb, lets install a few package requirements
 
-`sudo apt-get install php5 php5-sqlite php5-curl php5-json libfile-readbackwards-perl`
+`sudo apt-get install php5 php5-sqlite php5-curl' 
+`sudo apt-get install php5-json libfile-readbackwards-perl`
 
 ### Install
 
