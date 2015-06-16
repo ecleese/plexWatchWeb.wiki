@@ -2,7 +2,8 @@
 For this install guide, a base Ubuntu 14.04 LTS and Apache 2.4.7 are used as a reference for the base install of PlexWatchWeb.
 
 ### Prerequisites
-A functional version of PlexWatch should be installed, the installation guide for this is [here](https://github.com/ljunkie/plexWatch)
+* A functional version of PlexWatch should be installed, the installation guide for this is [here](https://github.com/ljunkie/plexWatch)
+* You need to have installed git 
 
 First set to our home directory
 
@@ -10,7 +11,7 @@ First set to our home directory
 
 and before we actually install PlexWatchWeb, lets install a few package requirements
 
-`sudo apt-get install php5 php5-sqlite php5-curl' 
+`sudo apt-get install php5 php5-sqlite php5-curl`
 `sudo apt-get install php5-json libfile-readbackwards-perl`
 
 ### Install
