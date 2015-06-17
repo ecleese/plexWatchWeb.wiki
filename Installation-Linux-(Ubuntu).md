@@ -10,7 +10,7 @@ Apache install can be found [here](https://help.ubuntu.com/lts/serverguide/httpd
 
 First set to your home directory
 
-`cd ~/`  
+`cd ~/` 
 
 and before we actually install PlexWatchWeb, lets install a few package requirements
 
@@ -18,7 +18,11 @@ and before we actually install PlexWatchWeb, lets install a few package requirem
 
 ### Install
 
-'cd /var/www/html'
+if you have a default index.html file in apache we want to remove it for now
+
+`cd /var/www/html`
+
+`sudo rm index.html`
 
 Then to download the dev branch of PlexWatchWeb
 
@@ -26,23 +30,23 @@ Then to download the dev branch of PlexWatchWeb
 
 then unzip
 
-'unzip dev.zip'
+`unzip dev.zip`
 
-You will now have a folder PlexWatchWeb in your home dir. 
+You will now have a folder PlexWatchWeb-dev in your home dir. 
 
-if you have a default index.html file in apache we want to remove it for now
-
-'cd ~/'
-
-`sudo rm /var/www/html/index.html`
+`cd ~/`
 
 now move the downloaded package to the WebServer base dir. (you can shift it anywhere in /var/www/<your_dir> depending on your apache set up. /var/www/HTML is the default place Apache will look for index.php file. Look into vhost config if you have multiple sites or different set ups.
 
-`sudo mv PlexWatchWeb/* /var/www/html`
+`sudo mv PlexWatchWeb-dev/* /var/www/html`
 
-and delete the PlexWatchWeb download folder
+and delete the PlexWatchWeb-dev download folder
 
-`sudo rm -R PlexWatchWeb`
+`sudo rm -R PlexWatchWeb-dev`
+
+and delete the zip file
+
+`sudo rm dev.zip`
 
  Now we need to make the database plexWatch.db writable by the Apache Webserver
 
