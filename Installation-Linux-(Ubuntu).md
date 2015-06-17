@@ -22,7 +22,7 @@ if you have a default index.html file in apache we want to remove it for now
 
 `sudo rm /var/www/html/index.html`
 
-Then to download the dev branch of PlexWatchWeb
+Then to download the **dev** branch of PlexWatchWeb.  If you want the master branch adjust the line below and folders mentioned accordingly).
 
 `wget https://github.com/ecleese/plexWatchWeb/archive/dev.zip`
 
