@@ -18,13 +18,21 @@ and before we actually install PlexWatchWeb, lets install a few package requirem
 
 ### Install
 
+'cd /var/www/html'
+
 Then to download the dev branch of PlexWatchWeb
 
-`sudo git clone --recursive --branch dev https://github.com/ecleese/plexWatchWeb`
+`wget https://github.com/ecleese/plexWatchWeb/archive/dev.zip`
+
+then unzip
+
+'unzip dev.zip'
 
 You will now have a folder PlexWatchWeb in your home dir. 
 
 if you have a default index.html file in apache we want to remove it for now
+
+'cd ~/'
 
 `sudo rm /var/www/html/index.html`
 
