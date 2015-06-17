@@ -20,9 +20,7 @@ and before we actually install PlexWatchWeb, lets install a few package requirem
 
 if you have a default index.html file in apache we want to remove it for now
 
-`cd /var/www/html`
-
-`sudo rm index.html`
+`sudo rm /var/www/html/index.html`
 
 Then to download the dev branch of PlexWatchWeb
 
@@ -34,9 +32,7 @@ then unzip
 
 You will now have a folder PlexWatchWeb-dev in your home dir. 
 
-`cd ~/`
-
-now move the downloaded package to the WebServer base dir. (you can shift it anywhere in /var/www/<your_dir> depending on your apache set up. /var/www/HTML is the default place Apache will look for index.php file. Look into vhost config if you have multiple sites or different set ups.
+Now move the downloaded package to the WebServer base dir. (you can shift it anywhere in /var/www/<your_dir> depending on your apache set up. /var/www/HTML is the default place Apache will look for index.php file. Look into vhost config if you have multiple sites or different set ups.
 
 `sudo mv PlexWatchWeb-dev/* /var/www/html`
 
