@@ -30,15 +30,15 @@ then unzip
 
 `unzip dev.zip`
 
-You will now have a folder PlexWatchWeb-dev in your home dir. 
+You will now have a folder plexWatchWeb-dev in your home dir. 
 
 Now move the downloaded package to the WebServer base dir. (you can shift it anywhere in /var/www/<your_dir> depending on your apache set up. /var/www/HTML is the default place Apache will look for index.php file. Look into vhost config if you have multiple sites or different set ups.
 
-`sudo mv PlexWatchWeb-dev/* /var/www/html`
+`sudo mv plexWatchWeb-dev/* /var/www/html`
 
-and delete the PlexWatchWeb-dev download folder
+and delete the plexWatchWeb-dev download folder
 
-`sudo rm -R PlexWatchWeb-dev`
+`sudo rm -R plexWatchWeb-dev`
 
 and delete the zip file
 
