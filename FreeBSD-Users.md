@@ -12,7 +12,7 @@ Test and verify everything is working, run it twice, just to be sure
 
 By default the database will be created at /usr/local/share/plexWatch/plexWatch.db change user/group
 
-    chmod -R nobody:nobody /usr/local/share/plexWatch
+    chown -R nobody:nobody /usr/local/share/plexWatch
 
 Create a cron, I suggest using a service account, however in this case, we will use nobody like above (second one optional)
 
